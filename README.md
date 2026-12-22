@@ -1,32 +1,38 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/clickist-dark.png">
-  <img src="assets/clickist-light.png" width="100%" alt="Clickist · 外设点击者">
-</picture>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hello-dark.svg">
+    <img width="342" src="assets/hello-light.svg" alt="Hi, I'm Clickist.">
+  </picture>
+  <p>测鼠标，练瞄准，写点小工具。</p>
+  <p>
+    <a href="https://space.bilibili.com/14425468"><img src="assets/bilibili.svg" height="28" alt="B 站 · 外设点击者"></a>&nbsp;
+    <a href="https://x.com/BinaryCook1e"><img src="assets/x.svg" height="28" alt="X · BinaryCook1e"></a>
+  </p>
+</div>
 
-我平时测鼠标，也练瞄准。围绕这两件事，做了两个东西。
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://aimingcookie.com/"><img width="100%" src="assets/aiming-cookie.png" alt="Aiming Cookie"></a>
+      <p><strong>Aiming Cookie</strong><br>打完一局 KovaaK’s，跟 AI 一起看回放。</p>
+      <a href="https://aimingcookie.com/#video">看演示 ↗</a>　<a href="https://github.com/Clickist/Aiming-cookie">GitHub</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://play.gearclickist.com/"><img width="100%" src="assets/mousedle.png" alt="鼠一把"></a>
+      <p><strong>鼠一把</strong><br>把 Wordle 的单词换成鼠标，和朋友比一局。</p>
+      <a href="https://play.gearclickist.com/">在线玩 ↗</a>　<a href="https://github.com/Clickist/mousedle">GitHub</a>
+    </td>
+  </tr>
+</table>
 
-### [Aiming Cookie](https://github.com/Clickist/Aiming-cookie)　/　练瞄准
+<h3>视频选集</h3>
 
-一局打完，分数涨了，但刚才那几枪到底好在哪？
+<p align="center">
+  <a href="https://www.bilibili.com/video/BV1MzigBPEob/"><img width="32%" src="assets/awards.jpg" alt="2025 年度鼠标颁奖典礼"></a>
+  <a href="https://www.bilibili.com/video/BV1uttDz5EzE/"><img width="32%" src="assets/glass.jpg" alt="玻璃鼠标垫入坑指南"></a>
+  <a href="https://www.bilibili.com/video/BV15ASqBSERu/"><img width="32%" src="assets/fingertip.jpg" alt="指握鼠标入坑指南"></a>
+</p>
 
-我做了个能跟你一起看录像的 AI 教练。它把 KovaaK's 里的靶子、鼠标轨迹和开枪时刻对齐。点一下教练提到的时间，就能回去看那一枪。
-
-[看复盘演示](https://aimingcookie.com/#video)　·　[下载 Windows 版](https://github.com/Clickist/Aiming-cookie/releases/latest)
-
-### [鼠一把 · mousedle](https://github.com/Clickist/mousedle)　/　猜鼠标
-
-把 Wordle 里的单词换成鼠标。一个人猜，或者拉个朋友来比比谁更懂外设。
-
-[在线玩一局 ↗](https://play.gearclickist.com/)
-
-### 其他作品
-
-- [resonance](https://github.com/Clickist/resonance)　把 Apple Music 的播放记录排成一本可以慢慢翻的听歌报告。
-- [searxng-forge](https://github.com/Clickist/searxng-forge)　用自己的服务器搭搜索，实测哪些搜索引擎好用，再调权重。
-- [gemini-auth-search](https://github.com/Clickist/gemini-auth-search)　用 Google 账号登录，给命令行接上 Gemini 联网搜索。
-
----
-
-[B 站](https://space.bilibili.com/14425468)　·　[X / BinaryCook1e](https://x.com/BinaryCook1e)　　TypeScript · Python · Rust · Cloudflare
-
-摄影修图业余选手。量化交易学习中，主修踩坑。
+<p align="center">
+  <img src="assets/tools.svg" width="245" alt="TypeScript · Python · Rust · React · Node.js · Cloudflare · Docker">
+</p>
